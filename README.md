@@ -1,61 +1,69 @@
-# 🎙️ FluencyAI - Unlimited AI English Speaking App
+# SCHOOL OF ECHOES — The Reef Remembers
 
-> **"Speak English Without Limits."**  
-> Practice real, natural, real-time voice conversations with your private AI English tutor anytime, anywhere — 24/7 with zero limits.
+A small, playable browser-game prototype for desktop and mobile. You play as a reef fish who can replay its recent swimming path as a glowing echo. Echoes can distract sharks and activate ancient coral switches.
 
----
+## Run the game
 
-## 🌟 Key Features
+### Easiest option (Windows)
+1. Extract `SCHOOL_OF_ECHOES.zip`.
+2. Open the extracted `school-of-echoes` folder.
+3. Double-click `START_GAME.bat` or open `index.html` in Chrome/Edge.
 
-1. **Unlimited Speaking Practice**:
-   - No session limits, paywalls, or token cutoffs during active lessons.
-   - Natural two-person voice conversation loop: **User speaks → AI listens → AI understands → AI responds naturally by voice → User speaks again**.
+### Run from a local server (recommended for development)
+If Python is installed, open a terminal in this folder and run:
 
-2. **AI Tutor Marketplace**:
-   - **Sarah Jenkins** (American Accent): Friendly Conversation, Daily Life, Fluency & Confidence.
-   - **James Sterling** (British Accent): Business English, Executive Communication & Boardroom Pitching.
-   - **Emma Thornton** (Australian Accent): IELTS & TOEFL Exam Coach (Band 8.5+ Focus).
-   - **Liam O'Connor** (Canadian Accent): Slang, Idioms, Pop Culture & Natural Native Cadence.
-   - **Dr. Elena Rostova** (Neutral European Accent): Grammar Doctor & Accent Reduction.
-   - **Marcus Vance** (Silicon Valley Accent): Software Engineering, Tech Standups & FAANG Mock Interviews.
-   - **Custom AI Tutor Creator**: Craft personalized tutors with custom accents, avatars, topics, and strictness levels!
-
-3. **Live Voice Calling Room**:
-   - Animated visualizer and pulsing voice avatar reacting dynamically to speech.
-   - Real-time Speech-to-Text (STT) and accent-matched Text-to-Speech (TTS).
-   - Live Grammar Correction HUD highlighting errors and diffs in real-time.
-   - CEFR Level Vocabulary Upgrade alerts (e.g., *very good* $\rightarrow$ *exceptional* [C1]).
-   - Real-time transcript with replayable audio, subtitle translations (15+ languages), and adjustable speech speed (0.75x, 1.0x, 1.25x).
-
-4. **Post-Call Performance Report**:
-   - Fluency Score percentage, Speaking Pace (WPM), and Grammar Accuracy metrics.
-   - Complete breakdown of grammatical corrections.
-   - Interactive Vocabulary Flashcards for newly learned words.
-   - Personalized actionable homework exercises.
-
-5. **Pronunciation & Shadowing Studio**:
-   - Listen to native audio, record pronunciation, and evaluate phonetics with IPA notation.
-
-6. **Vocab Vault**:
-   - Spaced-repetition flashcard deck categorized by CEFR difficulty (B2, C1, C2).
-
----
-
-## 🚀 Getting Started
-
-### Method 1: Instant Launch (Zero Setup)
-Simply open [`index.html`](file:///c:/Users/Administrator/Documents/ai%20tutor/index.html) in Google Chrome, Microsoft Edge, Brave, or any modern web browser.
-
-### Method 2: Local Dev Server
 ```bash
-npx serve .
-# or
-npm install
-npm run dev
+python -m http.server 8000
 ```
 
----
+Then visit <http://localhost:8000>.
 
-## ⚙️ AI Engine & Settings
-- **Built-in Smart Conversational Engine**: Works 100% out of the box with zero API keys required.
-- **Gemini API Integration (Optional BYOK)**: Click the ⚙️ Settings icon in the top navigation bar to insert your Google Gemini API key for ultra-deep dynamic contextual reasoning.
+No npm install or external game engine is required for this prototype.
+
+## Controls
+
+- **WASD / Arrow keys:** Swim
+- **E:** Create an echo from your last four seconds of movement
+- **Space:** Short speed boost
+- **Escape:** Pause
+- **Mobile:** Use the on-screen directional buttons, ECHO and BOOST buttons
+
+## Objective
+
+In each reef, rescue all three baby fish, awaken every echo coral switch, then swim to the exit portal. You have three lives. Sharks chase the nearest visible target, including your echoes.
+
+## Included features
+
+- Three progressively harder reef levels
+- Recorded-path echo replay (up to two echoes at once)
+- Echoes can activate coral switches and distract sharks
+- Shark pursuit and collision/life system
+- Baby fish rescue objectives and exit gate
+- Score, best score (saved in browser local storage), boost, pause and game-over states
+- Keyboard and touch controls
+- Canvas-drawn scenery and characters; no downloaded art assets required
+
+## Project structure
+
+```text
+school-of-echoes/
+  index.html
+  START_GAME.bat
+  ANTIGRAVITY_PROMPT.md
+  README.md
+  package.json
+  src/
+    styles.css
+    game.js
+```
+
+## Open in Antigravity
+
+1. Extract this ZIP to a folder you can find easily.
+2. In Antigravity, choose **Open Folder** (or the equivalent project/workspace command) and select the extracted `school-of-echoes` folder.
+3. The playable prototype is `index.html` and the game logic is in `src/game.js`.
+4. To ask the coding agent to improve it, open `ANTIGRAVITY_PROMPT.md` and paste its contents into the agent chat. Ask the agent to work in the current folder and preserve the existing playable prototype.
+
+## Scope and limitations
+
+This is a 2D browser prototype, not a finished 3D title. It has local single-player gameplay; it does not yet include online multiplayer, accounts, cloud saves, a backend, or production-ready mobile app packaging. The included Antigravity prompt describes a roadmap for extending it.
