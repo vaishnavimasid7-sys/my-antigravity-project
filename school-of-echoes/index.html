@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <meta name="theme-color" content="#061a32" />
+  <title>School of Echoes — The Reef Remembers</title>
+  <link rel="stylesheet" href="src/styles.css" />
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark">≈</div>
+        <div><div class="eyebrow">AN UNDERWATER ECHO ADVENTURE</div><h1>SCHOOL <span>OF ECHOES</span></h1></div>
+      </div>
+      <div class="top-stats">
+        <div class="stat"><small>REEF</small><strong id="level-label">01 / 03</strong></div>
+        <div class="stat"><small>RESCUED</small><strong id="rescued-label">0 / 3</strong></div>
+        <div class="stat"><small>LIVES</small><strong id="lives-label">♥ ♥ ♥</strong></div>
+        <div class="stat score-stat"><small>SCORE</small><strong id="score-label">0000</strong></div>
+      </div>
+    </header>
+
+    <section class="game-frame" aria-label="School of Echoes game">
+      <canvas id="game" width="960" height="620" aria-label="Underwater adventure game canvas"></canvas>
+      <div class="canvas-shade"></div>
+      <div class="level-note" id="objective">RESCUE 3 BABY FISH · ACTIVATE THE ECHO CORAL</div>
+      <div class="toast" id="toast" aria-live="polite"></div>
+      <div class="overlay" id="overlay">
+        <div class="overlay-card">
+          <div class="overline" id="overlay-kicker">A REEF FULL OF SECRETS</div>
+          <h2 id="overlay-title">THE REEF<br><em>REMEMBERS</em></h2>
+          <p id="overlay-copy">Your past self can become your teammate. Swim, record an echo, and use it to distract predators and awaken the ancient coral.</p>
+          <div class="howto">
+            <span><b>WASD / ARROWS</b> Swim</span>
+            <span><b>E</b> Create echo</span>
+            <span><b>SPACE</b> Burst of speed</span>
+          </div>
+          <button id="play-button" class="primary-button">DIVE IN <span>↗</span></button>
+          <div class="tiny-note">NO DOWNLOADS · PLAY IN YOUR BROWSER</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="control-row">
+      <div class="control-hint"><span class="keycap">W A S D</span><span class="keycap">↑ ↓ ← →</span><span>Swim</span><span class="divider">/</span><span class="keycap">E</span><span>Create echo</span></div>
+      <div class="action-controls">
+        <button id="echo-button" class="action-button echo-button"><span class="button-icon">◉</span><span>ECHO</span><small id="echo-status">RECORDING</small></button>
+        <button id="boost-button" class="action-button boost-button"><span class="button-icon">✦</span><span>BOOST</span><small>SPACE</small></button>
+        <button id="pause-button" class="icon-button" aria-label="Pause game">Ⅱ</button>
+      </div>
+    </section>
+    <div class="mobile-controls" aria-label="Touch controls">
+      <div class="dpad">
+        <button data-dir="up" aria-label="Swim up">▲</button>
+        <div><button data-dir="left" aria-label="Swim left">◀</button><button data-dir="down" aria-label="Swim down">▼</button><button data-dir="right" aria-label="Swim right">▶</button></div>
+      </div>
+      <div class="mobile-actions"><button id="mobile-echo">ECHO</button><button id="mobile-boost">BOOST</button></div>
+    </div>
+    <footer><span>© SCHOOL OF ECHOES · PROTOTYPE 0.1</span><span>FIND YOUR SCHOOL. TRUST YOUR ECHO.</span></footer>
+  </main>
+  <script src="src/game.js"></script>
+</body>
+</html>
