@@ -1,9 +1,0 @@
-{
-  "name": "school-of-echoes",
-  "version": "0.1.0",
-  "private": true,
-  "description": "A browser-based underwater echo puzzle adventure prototype.",
-  "scripts": {
-    "start": "python -m http.server 8000"
-  }
-}
